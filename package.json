@@ -16,7 +16,7 @@
     }
   },
   "dependencies": {
-    "cordova-android": "~7.1.4",
+    "cordova-android": "~14.0.1",
     "cordova-plugin-fcm-with-dependecy-updated": "git+https://github.com/andrehtissot/cordova-plugin-fcm-with-dependecy-updated.git"
   }
 }
